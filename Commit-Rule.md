@@ -1,12 +1,13 @@
 <html>
 <body>
 
-### <strong>이모지</strong>:: <strong>커밋메시지</strong></p>
+### 커밋
 <pre><code class="language-json">ex)
 ✨:: LoginPage 퍼블리싱
 💄:: LoginPage style변경
 </code></pre>
 
+### PR
 ```
 🔀:: (#01)LoginPage
 ```
