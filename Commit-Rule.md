@@ -1,11 +1,15 @@
 <html>
 <body>
 
-### <strong>이모지</strong> :: (<strong>#이슈번호</strong>)<strong>커밋메시지</strong></p>
+### <strong>이모지</strong>:: <strong>커밋메시지</strong></p>
 <pre><code class="language-json">ex)
-✨ :: LoginPage 퍼블리싱
-💄 :: LoginPage style변경
+✨:: LoginPage 퍼블리싱
+💄:: LoginPage style변경
 </code></pre>
+
+```json
+🔀:: (#01)LoginPage
+```
 
 
 이모지 | 설명
