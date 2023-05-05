@@ -7,7 +7,7 @@
 💄:: LoginPage style변경
 </code></pre>
 
-```json
+```
 🔀:: (#01)LoginPage
 ```
 
