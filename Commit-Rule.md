@@ -3,8 +3,8 @@
 
 ### <strong>이모지</strong> :: (<strong>#이슈번호</strong>)<strong>커밋메시지</strong></p>
 <pre><code class="language-json">ex)
-✨ :: (#1)LoginPage 퍼블리싱
-💄 :: (#2)LoginPage style변경
+✨ :: LoginPage 퍼블리싱
+💄 :: LoginPage style변경
 </code></pre>
 
 
